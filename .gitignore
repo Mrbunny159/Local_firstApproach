@@ -1,0 +1,14 @@
+# Ignore the Virtual Environment
+venv/
+__pycache__/
+
+# Ignore the Database (It's local and heavy)
+database/
+*.sqlite3
+
+# Ignore Environment Variables
+.env
+
+# Ignore IDE settings
+.vscode/
+.idea/
